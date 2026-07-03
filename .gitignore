@@ -1,0 +1,57 @@
+# ===== 敏感数据 =====
+.env
+.env.*
+*.pem
+*.key
+
+# ===== 数据库（含 API 密钥等凭据，绝不能上传）=====
+*.db
+*.db-shm
+*.db-wal
+data/
+server/data/
+
+# ===== 编译产物 =====
+server/*.exe
+server/*.exe~
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ===== 前端构建 =====
+web/dist/
+web/node_modules/
+web/tsconfig.tsbuildinfo
+
+# ===== Go =====
+server_src/vendor/
+
+# ===== 参考截图（设计稿，非项目源码）=====
+cloudflare dns/
+cloudflare tunnel*/
+腾讯云 DNSPod/
+腾讯云 EdgeOne/
+
+# ===== 临时文件 =====
+tmp/
+output/
+*.log
+*.bak
+*.tmp
+
+# ===== 系统 / IDE =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== 个人笔记 =====
+tunnel
+
+# ===== QoderWork =====
+AGENTS.md
+CONTEXT.md
